@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "墨笺 StudyCards",
+    "description": "把结构化 Markdown 笔记生成可离线自测的抽认卡网页，并在 DSH 中提供 study_cards 工具。",
+    "detail": "docs/DETAIL.md"
+  }
+}
