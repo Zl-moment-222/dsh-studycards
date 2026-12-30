@@ -1,0 +1,41 @@
+{
+  "name": "dsh-studycards",
+  "version": "1.0.0",
+  "description": "墨笺 StudyCards：把结构化 Markdown 笔记变成可离线自测的抽认卡。",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./index.js",
+    "./core": "./core.mjs",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "study-cards": "./bin/study-cards.mjs"
+  },
+  "files": [
+    "index.js",
+    "core.mjs",
+    "bin",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "^0.4.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "test": "node --test test/core.test.mjs test/plugin.test.mjs test/cli.test.mjs",
+    "demo": "node bin/study-cards.mjs examples/dsh-notes.md --title \"DeepSeek Harness 入门六问\" --out demo/dsh-study-deck.html"
+  }
+}
