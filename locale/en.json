@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "StudyCards",
+    "description": "Turn structured Markdown notes into an offline, self-testing flashcard deck and expose a study_cards tool in DSH.",
+    "detail": "docs/DETAIL.md"
+  }
+}
